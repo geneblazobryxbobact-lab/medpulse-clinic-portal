@@ -55,5 +55,5 @@
 - **Bryxbob Geneblazo** — Lead Developer: System Architecture, Database Migrations/Seeders, RBAC, EMR & Billing Module
 - **Gian Carlos Galiza** — Backend Logic: Appointment Controller, Request Validation & Route Protection
 - **Juan Miguel Laxamana** — Frontend UI/UX: Bootstrap 5 Dashboard Layout, Modals & Custom Styling
-- **Kurt Ashley Adam** — Database & QA: Schema Testing, Seeder Verification & End-to-End Bug Testing
+- **Kurt Ashley Adam** — Database & QA: Schema Testing, Seeder Verification, Functional QA & End-to-End Bug Testing
 - **Jherhickson David** — Documentation & Presentation: System Documentation PDF, User Guide, Presentation Slides & Demo Coordination
