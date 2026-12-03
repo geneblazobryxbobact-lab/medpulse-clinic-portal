@@ -22,6 +22,38 @@
 ## Installation & Local Setup
 
 1. **Clone the repository**
-   ```bash
-  git clone https://github.com/geneblazobryxbobact-lab/medpulse-clinic-portal.git
-   cd medpulse-clinic-portal
+   `git clone [https://github.com/geneblazobryxbobact-lab/medpulse-clinic-portal.git](https://github.com/geneblazobryxbobact-lab/medpulse-clinic-portal.git)`
+   `cd medpulse-clinic-portal`
+
+2. **Install PHP & Frontend dependencies**
+   `composer install`
+   `npm install && npm run build`
+
+3. **Configure environment variables**
+   `cp .env.example .env`
+   `php artisan key:generate`
+   Update the database settings in `.env`: `DB_DATABASE=medpulse`, `DB_USERNAME=root`, `DB_PASSWORD=`
+
+4. **Run database migrations and seeders**
+   `php artisan migrate --seed`
+
+5. **Start the local development server**
+   `php artisan serve`
+   Open `[http://127.0.0.1:8000](http://127.0.0.1:8000)` in your browser.
+
+---
+
+## Default Test Accounts (via Seeder)
+| Role | Email | Password |
+| :--- | :--- | :--- |
+| **Admin / Doctor** | `admin@medpulse.com` | `password123` |
+| **Patient** | `patient@medpulse.com` | `password123` |
+
+---
+
+## Group Members & Contributions
+- **Bryxbob Geneblazo** — Lead Developer: System Architecture, Database Migrations/Seeders, RBAC, EMR & Billing Module
+- **Gian Carlos Galiza** — Backend Logic: Appointment Controller, Request Validation & Route Protection
+- **Juan Miguel Laxamana** — Frontend UI/UX: Bootstrap 5 Dashboard Layout, Modals & Custom Styling
+- **Kurt Ashley Adam** — Database & QA: Schema Testing, Seeder Verification & End-to-End Bug Testing
+- **Jherhickson David** — Documentation & Presentation: System Documentation PDF, User Guide & Demo Coordination
