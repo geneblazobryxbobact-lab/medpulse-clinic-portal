@@ -56,4 +56,4 @@
 - **Gian Carlos Galiza** — Backend Logic: Appointment Controller, Request Validation & Route Protection
 - **Juan Miguel Laxamana** — Frontend UI/UX: Bootstrap 5 Dashboard Layout, Modals & Custom Styling
 - **Kurt Ashley Adam** — Database & QA: Schema Testing, Seeder Verification & End-to-End Bug Testing
-- **Jherhickson David** — Documentation & Presentation: System Documentation PDF, User Guide & Demo Coordination
+- **Jherhickson David** — Documentation & Presentation: System Documentation PDF, User Guide, Presentation Slides & Demo Coordination
