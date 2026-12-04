@@ -57,3 +57,4 @@
 - **Juan Miguel Laxamana** — Frontend UI/UX: Bootstrap 5 Dashboard Layout, Modals & Custom Styling
 - **Kurt Ashley Adam** — Database & QA: Schema Testing, Seeder Verification, Functional QA & End-to-End Bug Testing
 - **Jherhickson David** — Documentation & Presentation: System Documentation PDF, User Guide, Presentation Slides & Demo Coordination
+**subject:** Web Technologies 2 | Pamantasan ng Lungsod ng Muntinlupa (CITCS)
